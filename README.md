@@ -30,7 +30,7 @@ The package hooks into Laravel’s native reporting: environment and exception f
 
 - **PHP** 8.2, 8.3, 8.4, 8.5, or 8.6
 - **Laravel** 10, 11, 12, or 13
-- **Guzzle** 7 (pulled in as a dependency)
+- **Guzzle** 7 or 8 (pulled in as a dependency: whichever your Laravel uses)
 
 ---
 
